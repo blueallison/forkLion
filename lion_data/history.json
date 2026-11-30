@@ -6079,6 +6079,22 @@
         "special": "particles"
       },
       "story": "Your lion evolved! Changes: body_color: green \u2192 galaxy"
+    },
+    {
+      "timestamp": "2026-11-30T05:47:57.146687",
+      "dna_hash": "0dec466229d18955",
+      "generation": 2,
+      "mutation_count": 139,
+      "rarity_score": 55.00000000000001,
+      "traits": {
+        "body_color": "galaxy",
+        "face_expression": "laughing",
+        "accessory": "wings",
+        "pattern": "spots",
+        "background": "forest",
+        "special": "particles"
+      },
+      "story": "Your lion evolved! Changes: pattern: solid \u2192 spots"
     }
   ]
 }
