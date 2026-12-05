@@ -6159,6 +6159,22 @@
         "special": "particles"
       },
       "story": "Your lion evolved! Changes: pattern: stripes \u2192 solid"
+    },
+    {
+      "timestamp": "2026-12-05T05:44:00.220363",
+      "dna_hash": "cc58f376fc0bcbd0",
+      "generation": 2,
+      "mutation_count": 144,
+      "rarity_score": 50.0,
+      "traits": {
+        "body_color": "galaxy",
+        "face_expression": "winking",
+        "accessory": "wings",
+        "pattern": "solid",
+        "background": "forest",
+        "special": "glow"
+      },
+      "story": "Your lion evolved! Changes: special: particles \u2192 glow"
     }
   ]
 }
