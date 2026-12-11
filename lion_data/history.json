@@ -6255,6 +6255,22 @@
         "special": "glow"
       },
       "story": "Your lion rested today. No visible changes."
+    },
+    {
+      "timestamp": "2026-12-11T13:18:49.484729",
+      "dna_hash": "37dce09756a2cf53",
+      "generation": 2,
+      "mutation_count": 149,
+      "rarity_score": 50.0,
+      "traits": {
+        "body_color": "holographic",
+        "face_expression": "surprised",
+        "accessory": "diamond_chain",
+        "pattern": "solid",
+        "background": "mountains",
+        "special": "glow"
+      },
+      "story": "Your lion evolved! Changes: face_expression: winking \u2192 surprised, background: forest \u2192 mountains"
     }
   ]
 }
