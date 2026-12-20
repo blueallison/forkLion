@@ -6399,6 +6399,22 @@
         "special": "glow"
       },
       "story": "Your lion evolved! Changes: background: mountains \u2192 city"
+    },
+    {
+      "timestamp": "2026-12-20T03:20:28.507947",
+      "dna_hash": "e0324cb2d0462b6f",
+      "generation": 2,
+      "mutation_count": 153,
+      "rarity_score": 51.66666666666667,
+      "traits": {
+        "body_color": "holographic",
+        "face_expression": "surprised",
+        "accessory": "diamond_chain",
+        "pattern": "swirls",
+        "background": "city",
+        "special": "glow"
+      },
+      "story": "Your lion evolved! Changes: pattern: stripes \u2192 swirls"
     }
   ]
 }
