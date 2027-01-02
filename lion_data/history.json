@@ -6607,6 +6607,22 @@
         "special": "aura"
       },
       "story": "Your lion evolved! Changes: accessory: diamond_chain \u2192 wizard_hat, special: energy \u2192 aura"
+    },
+    {
+      "timestamp": "2027-01-02T04:35:45.182228",
+      "dna_hash": "905f11ffda3a2a09",
+      "generation": 2,
+      "mutation_count": 162,
+      "rarity_score": 43.333333333333336,
+      "traits": {
+        "body_color": "crystal",
+        "face_expression": "cool",
+        "accessory": "wizard_hat",
+        "pattern": "stars",
+        "background": "city",
+        "special": "aura"
+      },
+      "story": "Your lion evolved! Changes: body_color: holographic \u2192 crystal"
     }
   ]
 }
